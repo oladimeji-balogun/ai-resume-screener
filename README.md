@@ -18,7 +18,7 @@ An AI-powered resume screening application built with Streamlit that helps both 
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/OlaTheTechie/ai-resume-screener.git
+git clone https://github.com/oladimeji-balogun/ai-resume-screener.git
 cd ai-resume-screener
 ```
 
